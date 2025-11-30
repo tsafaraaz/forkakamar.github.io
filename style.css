@@ -1,0 +1,129 @@
+      body {
+            margin: 0;
+            background-image: url(AOT1.jpeg);
+            color: #333;
+        }
+
+                header {
+            background-color: #1c2231;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        header h1 {
+            font-size: 28px;
+            letter-spacing: 1px;
+            color: #ffffff;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 1em;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c3defd;
+            border-bottom: 2px solid #A2AF9B;
+            padding-bottom: 4px;
+        }
+
+               main {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 30px;
+            background: #FFFFFF;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+                h1 {
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
+
+
+               img {
+            display: block;
+            max-width: 500px;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+               p {
+            font-size: 18px;
+            line-height: 1.7;
+            text-align: justify;
+            padding: 0 30px;
+            color: #444;
+        }
+
+               .button {
+            display: inline-block;
+            padding: 14px 30px;
+            background-color: #1c2231;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s;
+            text-decoration: none;
+        }
+
+        .button:hover {
+            background-color: #c3defd;
+            transform: translateY(-3px);
+        }
+
+                footer {
+            text-align: center;
+            padding: 20px;
+            color: #1c2231;
+            font-size: 14px;
+            margin-top: 40px
+        }
+        
+	@media (max-width: 200px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            main {
+                padding: 20px;
+                margin: 20px;
+            }
+
+            p {
+                padding: 0 10px;
+            }
+        }
